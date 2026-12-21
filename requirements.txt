@@ -1,8 +1,8 @@
 colorama==0.4.6
 mysqlclient==2.3.2
 progressbar2==4.7.1
-pyparsing==3.3.3
-PyYAML==6.0.4
-SQLAlchemy==2.0.58
+pyparsing==3.3.4
+PyYAML==6.0.5
+SQLAlchemy==2.0.59
 SQLAlchemy-Utils==0.43.0
 tvdb-v4-official==1.1.0
